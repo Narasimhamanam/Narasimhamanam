@@ -1,4 +1,4 @@
-# Narasimha Manam
+# Manam Narasimha
 
 I build full-stack applications and study how machine learning systems fail. I’m a final-year Computer Science student at R.V.R. & J.C. College of Engineering in India, graduating in 2027.
 
